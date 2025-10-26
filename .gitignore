@@ -13,3 +13,6 @@ vite.config.ts.*
 # Uploaded test files and assets
 attached_assets/
 test_upload/
+
+# Local state files
+.local/
