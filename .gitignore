@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment variables with secrets
+.env
+.env.local
+.env.*.local
+
+# Uploaded test files and assets
+attached_assets/
+test_upload/
