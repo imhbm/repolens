@@ -16,3 +16,6 @@ test_upload/
 
 # Local state files
 .local/
+
+# Images and assets
+client/public/favicon.png
